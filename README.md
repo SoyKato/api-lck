@@ -1,5 +1,5 @@
-# api-lck
-# api-lck
-# api-lck
-# api-lck
-# api-lck
+EQUIPO LCK
+
+Lizbeth
+Christian
+Kato
